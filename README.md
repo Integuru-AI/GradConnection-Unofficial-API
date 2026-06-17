@@ -4,7 +4,7 @@ Unofficial Python integrations for GradConnection.
 
 ## Integrations
 
-- `gradconnection_get_job_listings.py` - `get_job_listings` (15 live events).
+- `gradconnection_get_job_listings.py` - `get_job_listings`.
 
 ## Usage
 
